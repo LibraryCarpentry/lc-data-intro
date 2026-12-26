@@ -161,7 +161,14 @@ The '@' character.
 
 ### Add to what you know
 
-The string before the "@" could contain any kind of word character, special character or digit in any combination and length. How would you express this in regex? Hint: often addresses will have a dash (-) or dot (.) in them, and neither of these are included in the word character expression (\\w). How do you capture this in the expression?
+The string before the "@" could contain any kind of word character, special character or digit in any combination and length. How would you express this in regex?
+
+::::::::::::::: hint
+
+A dash (`-`) and a period (`.`) can appear before the `@`. The `\w`
+character class matches neither of them.
+
+:::::::::::::::::::::::::
 
 :::::::::::::::  solution
 
@@ -189,7 +196,13 @@ The string before the "@" could contain any kind of word character, special char
 
 ### Finish the expression
 
-The string after the "@" could contain any kind of word character, special character or digit in any combination and length as well as the dash. In addition, we know that it will have some characters after a period (`.`). Most common domain names have two or three characters, but many more are now possible ([access the latest list](https://data.iana.org/TLD/tlds-alpha-by-domain.txt)). What expression would capture this? Hint: the `.` is also a metacharacter, so you will have to use the escape `\` to express a literal period. Note: for the string after the period, we did not try to match a `-` character, since those rarely appear in the characters after the period at the end of an email address.
+The string after the "@" could contain any kind of word character, special character or digit in any combination and length as well as the dash. In addition, we know that it will have some characters after a period (`.`). Most common domain names have two or three characters, but many more are now possible ([access the latest list](https://data.iana.org/TLD/tlds-alpha-by-domain.txt)). What expression would capture this? Note: for the string after the period, we did not try to match a `-` character, since those rarely appear in the characters after the period at the end of an email address.
+
+::::::::::::::: hint
+
+Use `\.` to match a literal period outside a character class.
+
+:::::::::::::::::::::::::
 
 :::::::::::::::  solution
 
