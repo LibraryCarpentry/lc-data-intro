@@ -1,4 +1,4 @@
-NOTE: This is the Carpentries Code of Conduct, however, I have added two different phone number formats for the exercise.
+NOTE: This is an outdated, modified sample file created ONLY for regular expression practice in the Library Carpentry Introduction to Working with Data lesson (including synthetic phone numbers added for exercises). It is NOT the official or current Carpentries Code of Conduct. For the official, up-to-date Carpentries Code of Conduct, please visit: https://docs.carpentries.org/policies/coc/
 
 
 The Carpentries Code of Conduct
